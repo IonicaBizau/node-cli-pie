@@ -1,6 +1,6 @@
 {
   "name": "cli-pie",
-  "version": "2.4.4",
+  "version": "2.4.5",
   "description": "Generate pie charts in terminal and text mode.",
   "main": "lib/index.js",
   "types": "index.d.ts",
