@@ -3,6 +3,7 @@
   "version": "2.4.4",
   "description": "Generate pie charts in terminal and text mode.",
   "main": "lib/index.js",
+  "types": "index.d.ts",
   "directories": {
     "example": "example",
     "test": "test"
